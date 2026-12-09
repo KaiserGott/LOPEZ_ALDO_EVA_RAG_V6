@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-12-08 22:29",
+  "python": "3.11.9",
+  "sentence_transformers": "6.3.0",
+  "seed": 42,
+  "top_k": 5,
+  "dense_model": "intfloat/multilingual-e5-base",
+  "include_header": true,
+  "n_pasajes": 2058,
+  "n_leyes": 50,
+  "corpus_fingerprint": "64b7e7365044",
+  "consultas_por_split": {
+    "dev": 20,
+    "test": 20
+  },
+  "bm25": "rank_bm25.BM25Okapi (k1=1.5, b=0.75 por defecto)",
+  "agregacion": "puntaje de la ley = max puntaje de sus pasajes",
+  "uso_de_apis_pagas": "ninguno"
+}

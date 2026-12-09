@@ -1,0 +1,5 @@
+split,method,recall5,ndcg5,rr
+dev,bm25,0.802,0.696,0.7
+dev,dense,1.0,0.933,0.927
+test,bm25,0.844,0.732,0.729
+test,dense,0.984,0.917,0.917

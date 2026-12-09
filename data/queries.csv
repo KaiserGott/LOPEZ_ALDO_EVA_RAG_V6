@@ -1,0 +1,41 @@
+id,consulta,tipo,leyes_relevantes,split
+q01,que pasa si no pago la cuota alimentaria de mis hijos,cotidiano,13944,dev
+q02,a partir de que edad puede ser juzgado penalmente un menor,cotidiano,22278,dev
+q03,ley 23737,numero_ley,23737,dev
+q04,que es un arrepentido y que beneficios puede recibir,cotidiano,27304,dev
+q05,como reclamo una indemnizacion por despido sin causa,sin_cobertura,,dev
+q06,que responsabilidad tiene una empresa por sobornar funcionarios,cotidiano,27401,dev
+q07,ley 27063,numero_ley,27063,dev
+q08,que requisitos se consideran para otorgar la libertad condicional,multiples,11179;24660;27375,dev
+q09,que pena tiene contactar a un menor por internet con fines sexuales,cotidiano,26904,dev
+q10,como hago un reclamo por una compra defectuosa,sin_cobertura,,dev
+q11,que proteccion y asistencia reciben las victimas de trata de personas,multiples,26364;26842,dev
+q12,como se reportan operaciones sospechosas de lavado de activos,cotidiano,25246;26683;27739,dev
+q13,que ley penaliza el acceso no autorizado a un sistema informatico,cotidiano,26388;11179,dev
+q14,como se castiga el homicidio por razones de genero,cotidiano,26791;11179,dev
+q15,que pena corresponde por causar una muerte al conducir imprudentemente,cotidiano,27347;11179,dev
+q16,ley 26485,numero_ley,26485,dev
+q17,como puedo recuperar un saldo a favor de impuestos,sin_cobertura,,dev
+q18,que significa suspension del juicio a prueba y cuando se puede pedir,cotidiano,24316;11179,dev
+q19,puede prescribir un delito sexual cometido contra una persona menor de edad,multiples,27206;26705;11179,dev
+q20,como se tramita la inscripcion de una marca comercial,sin_cobertura,,dev
+q21,que derechos tiene una victima durante un proceso penal,cotidiano,27372;27063,test
+q22,ley 27375,numero_ley,27375,test
+q23,cuando puede cumplirse una pena en prision domiciliaria,multiples,26472;24660,test
+q24,como se interrumpe la prescripcion de delitos contra menores,multiples,27206;26705;11179,test
+q25,que requisitos hay para obtener una jubilacion,sin_cobertura,,test
+q26,como se atribuye responsabilidad penal a una empresa por corrupcion,cotidiano,27401;11179,test
+q27,que derechos y garantias tiene una persona imputada,cotidiano,27063,test
+q28,que pasa con el sueldo del trabajo de una persona detenida,cotidiano,24660,test
+q29,ley 25892,numero_ley,25892,test
+q30,como se solicita la devolucion de un impuesto mal cobrado,sin_cobertura,,test
+q31,que puedo hacer si el otro progenitor impide ver a mi hijo,cotidiano,24270,test
+q32,que pena existe por tener estupefacientes para consumo personal,cotidiano,23737,test
+q33,como se define el abuso sexual y que pena establece la ley,multiples,25087;11179,test
+q34,que pasa si una persona deja de pagar alimentos a sus hijos,cotidiano,13944,test
+q35,como registrar el nacimiento de un hijo,sin_cobertura,,test
+q36,ley 26733,numero_ley,26733,test
+q37,que pena hay por abandonar el lugar despues de un choque con heridos,cotidiano,27347;11179,test
+q38,que normas contemplan el lavado de activos y la responsabilidad de empresas,multiples,25246;26683;27401;27739,test
+q39,que sanciona la manipulacion del mercado de valores,cotidiano,26733;11179,test
+q40,como pido una licencia de conducir por primera vez,sin_cobertura,,test

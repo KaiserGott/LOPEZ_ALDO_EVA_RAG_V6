@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-08T22:30:27-0300",
+  "python_version": "3.11.9",
+  "ollama_version": "0.40.21",
+  "ragas_version": "0.2.15",
+  "split": "test",
+  "retrieval_method": "dense",
+  "top_k": 5,
+  "n_queries": 20,
+  "n_laws": 50,
+  "n_passages": 2058,
+  "corpus_fingerprint": "64b7e7365044",
+  "generator_model": "qwen2.5:7b-instruct",
+  "judge_model": "qwen2.5:7b-instruct",
+  "same_generator_and_judge_model": true,
+  "embedding_model": "intfloat/multilingual-e5-base",
+  "ollama_base_url": "http://localhost:11434/v1",
+  "generation": {
+    "temperature": 0,
+    "max_tokens": 512,
+    "timeout_seconds": 180
+  },
+  "judge": {
+    "temperature": 0,
+    "max_tokens": 512,
+    "timeout_seconds": 900
+  },
+  "metrics": [
+    "faithfulness",
+    "answer_relevancy"
+  ],
+  "run_config": {
+    "timeout_seconds": 900,
+    "max_retries": 2,
+    "max_wait_seconds": 30,
+    "max_workers": 2
+  },
+  "system_prompt": "Sos un asistente informativo sobre normativa argentina. Responde en espanol usando exclusivamente la evidencia incluida en el contexto. No completes con conocimiento externo ni inventes normas, articulos o hechos. Para cada afirmacion juridica, cita el pasaje con el formato exacto [Ley NUMERO, art. ARTICULO, pasaje ID]. Si los pasajes no permiten responder de manera fundada, indica claramente que no podes determinarlo con el corpus disponible. No brindes asesoramiento legal personalizado."
+}
